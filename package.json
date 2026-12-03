@@ -1,0 +1,13 @@
+{
+  "name": "sitio-turismo-caribe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio web sencillo con un video de promocion de lugares turisticos del Caribe",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

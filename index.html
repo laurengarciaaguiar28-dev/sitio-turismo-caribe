@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Descubre el Caribe</title>
+  <meta name="description" content="Video de promoción de lugares turísticos del Caribe.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%23ff9a5a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="hero">
+    <div class="contenido">
+      <p class="sobretitulo">Bienvenido</p>
+      <h1>Descubre el Caribe</h1>
+      <p class="intro">
+        <!-- TEXTO PROVISIONAL: reemplazar por el texto final de la amiga -->
+        Playas de arena blanca, mar turquesa, naturaleza, historia y mucha música.
+        Dale play y déjate llevar.
+      </p>
+
+      <div class="marco-video">
+        <video id="video-promo" controls preload="metadata" poster="assets/img/poster.jpg">
+          <source src="assets/video/promo.mp4" type="video/mp4">
+          Tu navegador no soporta la reproducción de video.
+        </video>
+        <div id="aviso-video" class="aviso-video" hidden>
+          El video estará disponible muy pronto.
+        </div>
+      </div>
+    </div>
+
+    <svg class="olas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,64 C240,112 480,16 720,56 C960,96 1200,24 1440,64 L1440,120 L0,120 Z"></path>
+    </svg>
+  </main>
+
+  <footer class="pie">
+    <p>Sitio de promoción turística &middot; Caribe</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
